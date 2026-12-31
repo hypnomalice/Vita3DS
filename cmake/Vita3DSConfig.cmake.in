@@ -1,0 +1,7 @@
+@PACKAGE_INIT@
+
+include(CMakeFindDependencyMacro)
+find_dependency(VitaPICA)
+
+include("${CMAKE_CURRENT_LIST_DIR}/Vita3DSTargets.cmake")
+check_required_components(Vita3DS)

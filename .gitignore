@@ -1,0 +1,7 @@
+build*/
+_deps/
+*.vpk
+*.velf
+*.self
+__pycache__/
+*.pyc
